@@ -126,6 +126,14 @@ const tools: Tool[] = [
     isFeatured: false,
   },
   {
+    name: 'Kling AI',
+    category: 'Visuals & Code',
+    subcategory: 'For Carousels',
+    description: 'GenAI Video & Visuals. Turn product screenshots and prompts into studio-grade demo videos and social visuals via UI or remote MCP.',
+    url: 'https://kling.ai/',
+    isFeatured: false,
+  },
+  {
     name: 'Midjourney',
     category: 'Visuals & Code',
     subcategory: 'For Carousels',

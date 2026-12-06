@@ -57,6 +57,7 @@ Manual content creation is a context-switching nightmare for developers. This re
 ### For Carousels & Images
 * **[Supergrow](https://www.supergrow.ai/)** - Dedicated LinkedIn carousel maker. Turns text prompts into swipeable PDF slides.
 * **[PostNitro](https://postnitro.ai/)** - Generates branded carousels for LinkedIn/IG automatically.
+* **[Kling AI](https://kling.ai/)** - *GenAI Video & Visuals.* Turn product screenshots, prompts, and visual anchors into studio-grade demo videos and social visuals—via web UI or its official remote MCP server (`https://kling.ai/mcp/plugin`).
 * **[Midjourney](https://www.midjourney.com/)** - *GenAI Art.* The best quality for creating abstract header images or "attention grabber" visuals.
 * **[Canva](https://www.canva.com/)** - Use "Bulk Create" + CSV upload to generate 50 quotes/tips in 2 minutes.
 
