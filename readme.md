@@ -43,6 +43,7 @@ Manual content creation is a context-switching nightmare for developers. This re
 * **[Typefully](https://typefully.com/)** - Distraction-free editor for X/LinkedIn. Their "Vesper AI" is excellent for rewriting hooks to increase CTR.
 * **[TweetHunter](https://tweethunter.io/)** - The massive database of viral tweets. Search keywords like "SaaS" or "React" to see what format is working *right now*.
 * **[Perplexity](https://www.perplexity.ai/)** - *Research Assistant.* deeply research topics before you write to ensure factual density.
+* **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
 
 ---
 
